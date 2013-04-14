@@ -1,4 +1,3 @@
-## Contiki patches
 
 The following Contiki files have to be modified to run Zakke demo mote:
 
@@ -101,4 +100,5 @@ The configuration has been setup as follows:
 
 Before compiling (make) the file device/lib/Makefile was edited:
  `small-mcs51-stack-auto` replaced with `model-mcs51-stack-auto`
+
 For the long story see [this thread](http://comments.gmane.org/gmane.os.contiki.devel/6818)
