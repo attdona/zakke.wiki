@@ -1,4 +1,3 @@
-
 The following Contiki files have to be modified to run Zakke demo mote:
 
     sensors.c
@@ -65,7 +64,7 @@ For some reasons this code has to be modified with a local variable counter to w
 This consumes 1 byte of precious stack space.
 And more, other Contiki code may have to be changed.
 
-### peocess.c
+### process.c
 
 This seems a problem with module operator.
 
