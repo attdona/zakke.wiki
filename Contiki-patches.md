@@ -11,7 +11,7 @@ Help from sdcc developers will be really appreciated.
 
 The sdcc version that reproduces these bugs are:
 
-1. a recent snapshot: 3.2.1 version build #8457
+1. a recent snapshot, sddc -v: *SDCC : mcs51 3.2.1 #8457 (Apr 12 2013) (CYGWIN)*
 2. the 3.2.0 version
 3. the 3.0.0 version
 
